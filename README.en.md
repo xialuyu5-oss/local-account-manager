@@ -1,6 +1,16 @@
 # Local Account Manager
 
-[简体中文](.github/README.md) · **English**
+**English** · [简体中文](.github/README.md) · [日本語](README.ja.md) · **[Gallery](https://crazysop.github.io/projects/local-account-manager/)**
+
+<a href="https://crazysop.github.io/projects/local-account-manager/"><img align="right" src=".github/rootseeker.png" width="80" alt="Local Account Manager"></a>
+
+`Source only` · Flutter · Argon2id · AES-256-GCM
+
+**Keep passwords, one-time codes and renewals in an encrypted vault without a cloud account.**
+
+Build 1.7.0+12 from source. The optional Windows companion disconnects when the vault locks. The 1.7.0-r1 trial ZIP is not a public release here.
+
+[Browser integration](docs/browser-connection.md)
 
 An offline Flutter vault for passwords, one-time codes, subscriptions, servers, cards and renewal reminders. No sign-up or cloud account is required. Unlock it with your master password; move data between devices with an encrypted backup.
 
@@ -18,7 +28,7 @@ The first launch is in Simplified Chinese. **Open the globe menu on the lock scr
 
 On Windows, `1.7.0+12` adds an opt-in Chrome / Edge companion. Choose a login for the active HTTPS site, or explicitly create or update one. It disconnects when the vault locks. [Setup and supported forms](docs/browser-connection.md).
 
-For the Windows trial, use package revision `1.7.0-r1`, which includes the x64 VC++ runtime and extension `0.1.1`. Change and verify the password on the website before replacing the local copy. The extension does not retain the old password.
+If you already have the separately distributed Windows trial, use revision `1.7.0-r1`, which includes the x64 VC++ runtime and extension `0.1.1`. Change and verify the password on the website before replacing the local copy. The extension does not retain the old password.
 
 New vaults use Argon2id and AES-256-GCM to encrypt the entire collection. There is no automatic sync, telemetry, advertising or remote configuration. Due dates appear in the unlocked app, **not** as notifications after you quit. Secret clipboard cleanup is best-effort; the app cannot clear another app's clipboard history or promise cleanup after exit.
 
@@ -39,3 +49,7 @@ If the first `flutter pub get` on Windows reports missing symlink support, enabl
 Previously built `1.6.2+11` packages do not include the password-change, amount, or legacy-date fixes in the current source. The Android release configuration uses a debug signing key for sideload testing; physical-device checks and production signing are pending. No release build has been verified for iOS/iPadOS, macOS or Linux.
 
 [Translation guide](docs/i18n.md) · [Flutter entry point](flutter_app/lib/main.dart) · [Third-party notices](THIRD_PARTY_LICENSES)
+
+---
+
+[← RootSeeker · All projects](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.md)
